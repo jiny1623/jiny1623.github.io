@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hello! I am a first-year Ph.D. student in Computer Science and Engineering at the University of Michigan, where I'm advised by Prof. [Lu Wang](https://web.eecs.umich.edu/~wangluxy/). Previously, I was an undergraduate researcher at the [Vision & Learning Lab](https://vision.snu.ac.kr/) at Seoul National University, advised by Prof. [Gunhee Kim](https://vision.snu.ac.kr/gunhee/). 
+Hello! I am a second-year Ph.D. student in Computer Science and Engineering at the University of Michigan, where I'm advised by Prof. [Lu Wang](https://web.eecs.umich.edu/~wangluxy/). Previously, I was an undergraduate researcher at the [Vision & Learning Lab](https://vision.snu.ac.kr/) at Seoul National University, advised by Prof. [Gunhee Kim](https://vision.snu.ac.kr/gunhee/). 
 
 My primary research interests lie in natural language processing and machine learning, with a focus on developing adaptive and trustworthy AI systems that can operate reliably in dynamic environments. I work on:
   * Learning-to-critique with reinforcement learning for improving non-verifiable and long-horizon reasoning
@@ -30,6 +30,11 @@ I develop evaluation frameworks that diagnose model behavior at a detailed level
 
 ## Publications
 <!-- ============== -->
+* ### Co-Evolving Actor-Conditioned Critics for Non-Verifiable Generation   
+  **Jinyoung Kim**, Muhammad Khalifa, Lajanugen Logeswaran, Jaekyeom Kim, Moontae Lee, Honglak Lee, Lu Wang   
+  **Preprint**   
+  [[paper]](https://arxiv.org/abs/2608.30397) [[code]](https://github.com/jiny1623/taiscore) [[project page]](https://jiny1623.github.io/projects/taiscore/)
+
 * ### When Should Dense Retrievers Be Updated in Evolving Corpora? Detecting Out-of-Distribution Corpora Using GradNormIR   
   Dayoon Ko, **Jinyoung Kim**, Sohyeon Kim, Jinhyuk Kim, Jaehoon Lee, Seonghak Song, Minyoung Lee, Gunhee Kim   
   **ACL 2025 Findings**   
