@@ -1,19 +1,11 @@
 ---
 permalink: /
 title: About
-title_id: about
-author_profile: true
+layout: profile
 redirect_from:
   - /about/
   - /about.html
 ---
-
-<nav class="contact-links" aria-label="Contact and profiles">
-  <a href="{{ site.author.cv }}">CV</a>
-  <a href="mailto:{{ site.author.email }}">Email</a>
-  <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
-  <a href="https://github.com/{{ site.author.github }}">GitHub</a>
-</nav>
 
 I am a second-year Ph.D. student in Computer Science and Engineering at the University of Michigan, advised by Prof. [Lu Wang](https://web.eecs.umich.edu/~wangluxy/). Previously, I worked with Prof. [Gunhee Kim](https://vision.snu.ac.kr/gunhee/) in the Vision & Learning Lab at Seoul National University.
 
@@ -36,12 +28,12 @@ My ongoing work investigates how training can help language models explore diver
 ## Research Experience
 {: #experience}
 
-### University of Michigan — [LaunchNLP](https://launch.eecs.umich.edu/people)
+### [LAUNCH Lab](https://launch.eecs.umich.edu/people), University of Michigan
 
 Ph.D. Researcher · 2025–Present
 {: .entry-details}
 
-Advised by Prof. Lu Wang, I study LLM post-training, critique-based learning, and solution diversity. I collaborate with LG AI Research on critique-based LLM post-training.
+I collaborate with LG AI Research on critique-based LLM post-training. My other work explores how language models can find different solutions to the same problem.
 
 ### [Vision & Learning Lab](https://vision.snu.ac.kr/), Seoul National University
 
@@ -68,12 +60,29 @@ I developed a contrastive encoder to condition symbolic music generation on emot
 
 ### University of Michigan
 
-Ph.D. in Computer Science and Engineering · Aug. 2025 – Present
+Ph.D. in Computer Science and Engineering
+{: .record-lines}
+
+Aug. 2025 – Present
+{: .record-dates}
 
 ### Seoul National University
 
-B.S. in Computer Science and Engineering and B.A. in Economics · Mar. 2018 – Aug. 2024 · Summa Cum Laude
+B.S. in Computer Science and Engineering<br>
+B.A. in Economics<br>
+<em>Summa Cum Laude</em>
+{: .record-lines}
+
+Mar. 2018 – Aug. 2024
+{: .record-dates}
 
 ## Additional Experience
 
-Sergeant and squad leader, [Korean Augmentation to the U.S. Army](https://en.wikipedia.org/wiki/Korean_Augmentation_to_the_United_States_Army), 176th Financial Management Support Unit · Jul. 2020 – Jan. 2022
+### [Korean Augmentation to the U.S. Army (KATUSA)](https://en.wikipedia.org/wiki/Korean_Augmentation_to_the_United_States_Army)
+
+Sergeant and squad leader<br>
+176th Financial Management Support Unit
+{: .record-lines}
+
+Jul. 2020 – Jan. 2022
+{: .record-dates}
