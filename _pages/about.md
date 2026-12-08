@@ -17,7 +17,7 @@ redirect_from:
 
 I am a second-year Ph.D. student in Computer Science and Engineering at the University of Michigan, advised by Prof. [Lu Wang](https://web.eecs.umich.edu/~wangluxy/). Previously, I worked with Prof. [Gunhee Kim](https://vision.snu.ac.kr/gunhee/) in the Vision & Learning Lab at Seoul National University.
 
-My research focuses on large language models, particularly post-training, reasoning, and knowledge adaptation. My current work explores reinforcement learning for critique-based model improvement and training methods that enable models to discover diverse, high-quality solutions. Previously, I worked on retrieval-augmented generation and adapting language models to evolving real-world knowledge.
+My research focuses on large language models, particularly post-training and reasoning. I study how models learn from feedback on non-verifiable tasks and how they explore different approaches to the same problem. My recent work uses reinforcement learning to train models to give more useful critiques. Longer term, I aim to build research agents that support scientific discovery by proposing competing hypotheses and using experimental results to decide what to test next.
 
 I am seeking research internship opportunities for Summer 2027.
 {: .internship-note}
