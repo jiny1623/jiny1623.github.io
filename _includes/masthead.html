@@ -1,9 +1,7 @@
-<div class="masthead{% if page.layout == 'profile' %} masthead--profile{% endif %}">
+<div class="masthead">
   <div class="masthead__inner-wrap">
     <nav class="profile-nav" aria-label="Main navigation">
-      {% unless page.layout == 'profile' %}
       <a class="profile-nav__name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-      {% endunless %}
       <ul>
         {% for link in site.data.navigation.main %}
           {% if link.author_url %}

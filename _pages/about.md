@@ -1,11 +1,19 @@
 ---
 permalink: /
 title: About
-layout: profile
+title_id: about
+author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
+
+<nav class="contact-links" aria-label="Contact and profiles">
+  <a href="{{ site.author.cv }}">CV</a>
+  <a href="mailto:{{ site.author.email }}">Email</a>
+  <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+  <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+</nav>
 
 I am a second-year Ph.D. student in Computer Science and Engineering at the University of Michigan, advised by Prof. [Lu Wang](https://web.eecs.umich.edu/~wangluxy/). Previously, I worked with Prof. [Gunhee Kim](https://vision.snu.ac.kr/gunhee/) in the Vision & Learning Lab at Seoul National University.
 
