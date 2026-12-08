@@ -6,4 +6,4 @@ redirect_from:
   - /resume/
 ---
 
-[View Jinyoung Kim’s CV (PDF on Google Drive)]({{ site.author.cv }})
+[View Jinyoung Kim’s CV (December 2026, PDF)]({{ site.author.cv }})
