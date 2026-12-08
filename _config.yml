@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Jinyoung Kim"
 title_separator          : "-"
 name                     : &name "Jinyoung Kim"
-description              : &description "personal description"
+description              : &description "Jinyoung Kim is a Ph.D. student at the University of Michigan researching large language models, post-training, reasoning, and knowledge adaptation."
 url                      : https://jiny1623.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "jiny1623/jiny1623.github.io"
@@ -24,11 +24,12 @@ author:
   avatar           : "Jinyoung_Kim_0913.jpeg"
   name             : "Jinyoung Kim"
   pronouns         : # example: "she/her"  
-  bio              : "CSE PhD student @ UMich"
+  bio              : "Ph.D. student in CSE · University of Michigan"
   location         : "Ann Arbor, MI"
   # employer         : "Seoul National University"
   uri              : # URL
-  email            : "jiny1623@snu.ac.kr" 
+  email            : "jinykim@umich.edu"
+  cv               : "https://drive.google.com/file/d/1C44hPamECTSzpB5sXOgVjaMKfYzvm9-Y/view?usp=sharing"
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
@@ -78,7 +79,7 @@ author:
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false #change to true to add link to talkmap on talks page
 comments:
@@ -159,7 +160,26 @@ exclude:
   - Gemfile
   - Gruntfile.js
   - LICENSE
-  - README
+  - README.md
+  - CONTRIBUTING.md
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - images/3953273590_704e3899d5_m.jpg
+  - images/500x300.png
+  - images/bio-photo*.jpg
+  - images/editing-talk.png
+  - images/foo-bar-identity*.jpg
+  - images/image-alignment-*.jpg
+  - images/paragraph-*.png
+  - images/manifest.json
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins

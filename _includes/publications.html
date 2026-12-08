@@ -1,0 +1,15 @@
+<ul class="publication-list">
+  {% for item in site.data.papers %}
+    <li>
+      <h3>{{ item.title | escape }}</h3>
+      <p class="paper-authors">{{ item.authors | escape | replace: "Jinyoung Kim", "<strong>Jinyoung Kim</strong>" }}</p>
+      <p class="paper-venue">{{ item.venue }}</p>
+      <p>{{ item.contribution }}</p>
+      <div class="paper-links">
+        <a href="{{ item.paper }}" aria-label="Paper: {{ item.title | escape }}">Paper</a>
+        <a href="{{ item.code }}" aria-label="Code: {{ item.title | escape }}">Code</a>
+        {% if item.project %}<a href="{{ item.project | relative_url }}">Project</a>{% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>

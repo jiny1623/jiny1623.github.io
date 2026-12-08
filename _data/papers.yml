@@ -1,0 +1,28 @@
+- title: Co-Evolving Actor-Conditioned Critics for Non-Verifiable Generation
+  authors: Jinyoung Kim, Muhammad Khalifa, Lajanugen Logeswaran, Jaekyeom Kim, Moontae Lee, Honglak Lee, Lu Wang
+  venue: arXiv preprint · 2026
+  contribution: TAIScore rewards critiques that help a particular model revise a weakness in its answer, allowing the critic to adapt as the model improves.
+  paper: https://arxiv.org/abs/2608.30397
+  code: https://github.com/jiny1623/taiscore
+  project: /projects/taiscore/
+
+- title: When Should Dense Retrievers Be Updated in Evolving Corpora? Detecting Out-of-Distribution Corpora Using GradNormIR
+  authors: Dayoon Ko, Jinyoung Kim, Sohyeon Kim, Jinhyuk Kim, Jaehoon Lee, Seonghak Song, Minyoung Lee, Gunhee Kim
+  venue: Findings of ACL · 2025
+  contribution: GradNormIR uses gradient norms to flag new document collections that may require a dense retriever update before indexing.
+  paper: https://arxiv.org/abs/2506.01877
+  code: https://github.com/dayoon-ko/gradnormir
+
+- title: "DynamicER: Resolving Emerging Mentions to Dynamic Entities for RAG"
+  authors: Jinyoung Kim, Dayoon Ko, Gunhee Kim
+  venue: EMNLP · 2024
+  contribution: DynamicER benchmarks how well models link new expressions to known entities and uses time-based clustering to improve retrieval for question answering.
+  paper: https://arxiv.org/abs/2410.11494
+  code: https://github.com/jiny1623/DynamicER
+
+- title: "GrowOVER: How Can LLMs Adapt to Growing Real-World Knowledge?"
+  authors: Dayoon Ko, Jinyoung Kim, Hahyeon Choi, Gunhee Kim
+  venue: ACL · 2024
+  contribution: GrowOVER introduces continually updated question-answering and dialogue benchmarks and a method that lets a model reassess its answer and retrieve fresh evidence.
+  paper: https://arxiv.org/abs/2406.05606
+  code: https://github.com/dayoon-ko/GrowOVER
